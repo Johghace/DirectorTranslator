@@ -1,0 +1,102 @@
+[
+  {
+    "id": "shot_close_up",
+    "category": "景别",
+    "term": "特写",
+    "definition": "表现人物肩部以上或物体细部的镜头，强调情绪与细节",
+    "visual_feature": "主体占据大部分画幅，背景虚化",
+    "scenarios": ["情绪爆发", "关键道具", "面部表情"],
+    "colloquial": ["脸很大", "拍脸", "靠近脸", "只看到眼睛", "特写"],
+    "platform_keywords": {"jimeng": "面部特写", "tapnow": "特写镜头", "structured": "特写"}
+  },
+  {
+    "id": "shot_medium",
+    "category": "景别",
+    "term": "中景",
+    "definition": "表现人物腰部以上的镜头，兼顾动作与表情",
+    "visual_feature": "人物半身，环境可见",
+    "scenarios": ["对话", "日常动作"],
+    "colloquial": ["半身", "站着说话", "中景"],
+    "platform_keywords": {"jimeng": "中景半身", "tapnow": "中景", "structured": "中景"}
+  },
+  {
+    "id": "shot_wide",
+    "category": "景别",
+    "term": "全景",
+    "definition": "表现人物全身或场景全貌的镜头",
+    "visual_feature": "人物全身，环境占比大",
+    "scenarios": ["环境交代", "动作场面"],
+    "colloquial": ["全身", "整个场景", "全景"],
+    "platform_keywords": {"jimeng": "全景", "tapnow": "全景", "structured": "全景"}
+  },
+  {
+    "id": "move_push",
+    "category": "运镜",
+    "term": "推镜",
+    "definition": "摄影机向前移动靠近主体，强化注意力",
+    "visual_feature": "主体逐渐变大，背景压缩",
+    "scenarios": ["情绪递进", "揭示细节"],
+    "colloquial": ["慢慢靠近", "拉近", "镜头往前", "越来越近", "推近"],
+    "platform_keywords": {"jimeng": "缓慢推近", "tapnow": "推镜头", "structured": "推镜（dolly in）"}
+  },
+  {
+    "id": "move_pull",
+    "category": "运镜",
+    "term": "拉镜",
+    "definition": "摄影机向后移动远离主体，交代环境",
+    "visual_feature": "主体逐渐变小，环境展开",
+    "scenarios": ["结尾留白", "环境揭示"],
+    "colloquial": ["拉远", "后退", "镜头退后", "拉镜"],
+    "platform_keywords": {"jimeng": "缓慢拉远", "tapnow": "拉镜头", "structured": "拉镜（dolly out）"}
+  },
+  {
+    "id": "move_pan",
+    "category": "运镜",
+    "term": "摇镜",
+    "definition": "摄影机位置不变，镜头水平或垂直转动",
+    "visual_feature": "视角转动，画面扫过环境",
+    "scenarios": ["环视", "跟随视线"],
+    "colloquial": ["摇", "转头看", "环视", "扫一眼"],
+    "platform_keywords": {"jimeng": "镜头摇过", "tapnow": "摇镜头", "structured": "摇镜（pan）"}
+  },
+  {
+    "id": "move_fixed",
+    "category": "运镜",
+    "term": "固定镜头",
+    "definition": "机位与镜头方向保持不动",
+    "visual_feature": "画面稳定，主体在画内运动",
+    "scenarios": ["对话", "静态氛围"],
+    "colloquial": ["固定", "静止", "不动", "机位不动"],
+    "platform_keywords": {"jimeng": "固定镜头", "tapnow": "锁定机位", "structured": "固定镜头"}
+  },
+  {
+    "id": "angle_low",
+    "category": "机位角度",
+    "term": "仰拍",
+    "definition": "摄影机低于主体向上拍摄，增强压迫感或崇高感",
+    "visual_feature": "主体显得高大，背景多为天空",
+    "scenarios": ["权威", "压迫", "英雄感"],
+    "colloquial": ["仰视", "从下往上", "仰拍"],
+    "platform_keywords": {"jimeng": "低角度仰拍", "tapnow": "仰拍机位", "structured": "仰拍"}
+  },
+  {
+    "id": "light_back",
+    "category": "光影色彩",
+    "term": "逆光",
+    "definition": "光源在主体背后，形成轮廓光",
+    "visual_feature": "主体边缘发亮，正面偏暗",
+    "scenarios": ["剪影", "氛围", "神秘"],
+    "colloquial": ["逆光", "背光", "背后有光"],
+    "platform_keywords": {"jimeng": "逆光轮廓光", "tapnow": "逆光", "structured": "逆光"}
+  },
+  {
+    "id": "light_cool",
+    "category": "光影色彩",
+    "term": "冷色调",
+    "definition": "以蓝、青、冷白为主的色彩倾向",
+    "visual_feature": "画面偏蓝青，氛围冷静或压抑",
+    "scenarios": ["雨夜", "孤独", "悬疑"],
+    "colloquial": ["冷", "蓝色", "雨夜", "阴冷"],
+    "platform_keywords": {"jimeng": "冷色调蓝青", "tapnow": "冷色氛围", "structured": "冷色调"}
+  }
+]
